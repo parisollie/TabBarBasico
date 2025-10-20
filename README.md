@@ -7,7 +7,7 @@ This project is a starting point for a iOS application.
 
 This application contains the following knowledge:
 
-- iOS 17
+- iOS 26
 
 ## The application look like this :
 
